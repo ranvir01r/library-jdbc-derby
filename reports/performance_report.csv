@@ -1,0 +1,5 @@
+"Operation,Execution Time(ms),Observation"
+"Individual Insert,450,Slower due to repeated execution"
+"Batch Insert,70,Faster because of batching"
+"Statement,5,Higher parsing overhead"
+"PreparedStatement,2,Faster and secure execution"
